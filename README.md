@@ -1,19 +1,27 @@
 # 🤖 AI Hub Ultra
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue?logo=powershell)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows)
-![UI](https://img.shields.io/badge/UI-WPF-darkgreen)
-![AI](https://img.shields.io/badge/AI-Hub-purple)
-![Status](https://img.shields.io/badge/Status-Active-success)
-![License](https://img.shields.io/badge/License-Free%20to%20use-orange)
+Kleines Windows-Tool mit Direktlinks zu über 110 KI-Anwendungen, sortiert nach Kategorien. Keine Installation nötig.
 
-A modern AI launcher dashboard built with **PowerShell + WPF**.
+## Funktionen
 
-AI Hub Ultra provides a centralized graphical interface for quickly accessing popular AI platforms, including text AI, image generation tools, video AI services, voice synthesis platforms, and productivity assistants.
+- Über 110 KI-Tools in fünf Kategorien: Text & Chat, Agenten & Produktivität, Bild & Video, Audio & Musik, Code & Dev
+- Bis zu 6 Favoriten per Stern anheften, sie bleiben gespeichert
+- Rechtsklick auf einen Eintrag: Link kopieren oder im Standardbrowser öffnen
+- Heller und dunkler Modus
+- Deutsch und Englisch, richtet sich nach der Windows-Sprache und lässt sich umschalten
 
-**Ideal for beginners and professionals who regularly work with various AI tools.**
+Die Favoriten liegen in `%APPDATA%\AIHubUltra\favorites.json`. Das Tool selbst sendet keine Daten, es öffnet nur die Links im Browser.
 
-The ZIP file contains an executable file "AIHubUltra.exe" - Administrator rights are not required.
+## Lizenz
 
+AI Hub Ultra ist Freeware und darf privat und gewerblich kostenlos genutzt werden. Kopieren zur Weitergabe, Veröffentlichen, Verkaufen und Verändern sind nicht erlaubt. Offizielle Bezugsquelle ist https://alpha10.de. Die vollständigen Bedingungen stehen in `LICENSE.txt` und im Programm unter „Lizenz“.
 
-Free to use
+Für die verlinkten Webseiten sind allein deren Anbieter verantwortlich. Marken- und Produktnamen gehören ihren Eigentümern.
+
+## Entwickler unterstützen
+
+Wenn dir das Tool gefällt, freue ich mich über eine kleine Spende: https://ko-fi.com/alpha10
+
+## Autor
+
+© · https://alpha10.de
