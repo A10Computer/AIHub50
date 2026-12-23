@@ -1,6 +1,7 @@
 # 🤖 AI Hub Ultra
 
 Kleines Windows-Tool mit Direktlinks zu über 110 KI-Anwendungen, sortiert nach Kategorien. Keine Installation nötig.
+Tool-Seite und Download: https://alpha10.de/tools/Alpha10-AIHub-Ultra.php
 
 ## Funktionen
 
@@ -14,13 +15,12 @@ Die Favoriten liegen in `%APPDATA%\AIHubUltra\favorites.json`. Das Tool selbst s
 
 ## Lizenz
 
-AI Hub Ultra ist Freeware und darf privat und gewerblich kostenlos genutzt werden. Kopieren zur Weitergabe, Veröffentlichen, Verkaufen und Verändern sind nicht erlaubt. Offizielle Bezugsquelle ist https://alpha10.de. Die vollständigen Bedingungen stehen in `LICENSE.txt` und im Programm unter „Lizenz“.
-
+AI Hub Ultra ist Freeware und darf privat und gewerblich kostenlos genutzt werden. Kopieren zur Weitergabe, Veröffentlichen, Verkaufen und Verändern sind nicht erlaubt. Offizielle Bezugsquelle ist https://alpha10.de. 
 Für die verlinkten Webseiten sind allein deren Anbieter verantwortlich. Marken- und Produktnamen gehören ihren Eigentümern.
 
-## Entwickler unterstützen
+## Download
 
-Wenn dir das Tool gefällt, freue ich mich über eine kleine Spende: https://ko-fi.com/alpha10
+https://alpha10.de/tools/Alpha10-AIHub-Ultra.php
 
 ## Autor
 
